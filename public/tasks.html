@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задачи - Система управления проектами</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/themes/dark-neon.css" id="theme-css">
+</head>
+<body data-theme="dark">
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">Система управления проектами</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="users.html" class="nav-link">Пользователи</a></li>
+                <li><a href="clients.html" class="nav-link">Клиенты</a></li>
+                <li><a href="projects.html" class="nav-link">Проекты</a></li>
+                <li><a href="tasks.html" class="nav-link active">Задачи</a></li>
+                <li><a href="calendar.html" class="nav-link">Календарь</a></li>
+                <li><a href="leads.html" class="nav-link">Лиды</a></li>
+                <li><a href="transactions.html" class="nav-link">Транзакции</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Управление задачами</h1>
+        
+        <div class="actions">
+            <button id="add-task-btn" class="btn">Создать новую задачу</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Название</th>
+                    <th>Проект</th>
+                    <th>Ответственный</th>
+                    <th>Статус</th>
+                    <th>Дедлайн</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody id="tasks-table-body">
+                <!-- Задачи будут загружены сюда через JavaScript -->
+            </tbody>
+        </table>
+
+        <!-- Модальное окно создания задачи -->
+        <div id="task-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Создать новую задачу</h2>
+                <form id="task-form">
+                    <input type="hidden" id="task-id" value="">
+                    <input type="text" id="task-title" placeholder="Название задачи" required>
+                    <select id="task-project" required>
+                        <option value="">Выберите проект</option>
+                        <!-- Проекты будут загружены сюда через JavaScript -->
+                    </select>
+                    <input type="date" id="task-deadline">
+                    <textarea id="task-description" placeholder="Описание задачи"></textarea>
+                    <select id="task-status">
+                        <option value="Todo">Назначена</option>
+                        <option value="In_Progress">В процессе</option>
+                        <option value="Review">На проверке</option>
+                        <option value="Done">Завершена</option>
+                        <option value="Backlog">В очереди</option>
+                    </select>
+                    <button type="submit" class="btn">Создать задачу</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Система управления проектами. Все права защищены.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/tasks.js"></script>
+</body>
+</html>
