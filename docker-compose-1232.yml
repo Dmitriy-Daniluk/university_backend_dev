@@ -1,0 +1,52 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+    container_name: db
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: project_db
+    volumes:
+      - project_db_data:/var/lib/postgresql/data
+    networks:
+      - app-network
+
+  # Миграции (если нужно)
+  migrate:
+    image: migrate/migrate
+    container_name: migrate
+    depends_on:
+      - db
+    volumes:
+      - ./migrations:/migrations
+    command: >
+      sh -c "
+        migrate -path=/migrations 
+        -database 'postgresql://postgres:postgres@db:5432/project_db?sslmode=disable' up
+      "
+    networks:
+      - app-network
+
+  # Приложение Node.js
+  app:
+    build: .
+    container_name: app
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: project_db
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+    networks:
+      - app-network
+
+volumes:
+  project_db_data:
+
+networks:
+  app-network:
+    driver: bridge

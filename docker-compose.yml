@@ -1,0 +1,71 @@
+services:
+  db:
+    image: postgres:15
+    container_name: freelance-db
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "${DB_PORT}:${DB_PORT}"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+
+  # migrate:
+  #   image: migrate/migrate:latest
+  #   container_name: freelance-migrate
+  #   depends_on:
+  #     db:
+  #       condition: service_healthy
+  #   volumes:
+  #     - ./migrations:/migrations
+  #   command: ["-source", "file:///migrations", "-database", "postgresql://${DB_USER}:${DB_PASSWORD}@db:${DB_PORT}/${DB_NAME}?sslmode=disable", "up"]
+  #   restart: "no"
+
+  migrate:
+    image: migrate/migrate:latest
+    container_name: freelance-migrate
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./migrations:/migrations
+    entrypoint:
+      - "/migrate"
+      - "-source"
+      - "file:///migrations"
+      - "-database"
+      - "postgresql://${DB_USER}:${DB_PASSWORD}@db:${DB_PORT}/${DB_NAME}?sslmode=disable"
+    command: ["up"]
+    restart: "no"
+
+  app:
+    build: .
+    container_name: freelance-app
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      DB_HOST: ${DB_HOST}
+      DB_PORT: ${DB_PORT}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME}
+      DB_MAX_CONNS: ${DB_MAX_CONNS}
+      APP_NAME: ${APP_NAME}
+      APP_ENV: ${APP_ENV}
+      HTTP_PORT: ${HTTP_PORT}
+    ports:
+      - "${HTTP_PORT}:${HTTP_PORT}"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
