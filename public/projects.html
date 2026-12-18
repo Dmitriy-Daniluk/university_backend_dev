@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты - Система управления проектами</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/themes/dark-neon.css" id="theme-css">
+</head>
+<body data-theme="dark">
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">Система управления проектами</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="users.html" class="nav-link">Пользователи</a></li>
+                <li><a href="clients.html" class="nav-link">Клиенты</a></li>
+                <li><a href="projects.html" class="nav-link active">Проекты</a></li>
+                <li><a href="tasks.html" class="nav-link">Задачи</a></li>
+                <li><a href="calendar.html" class="nav-link">Календарь</a></li>
+                <li><a href="leads.html" class="nav-link">Лиды</a></li>
+                <li><a href="transactions.html" class="nav-link">Транзакции</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Управление проектами</h1>
+        
+        <div class="actions">
+            <a href="#" class="btn">Создать новый проект</a>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Название</th>
+                    <th>Клиент</th>
+                    <th>Статус</th>
+                    <th>Бюджет</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Веб-сайт компании</td>
+                    <td>ABC Corporation</td>
+                    <td><span style="color: #00c853;">Завершен</span></td>
+                    <td>50000 ₽</td>
+                    <td>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Просмотр</a>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Редактировать</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Мобильное приложение</td>
+                    <td>XYZ Ltd</td>
+                    <td><span style="color: #ffab00;">В процессе</span></td>
+                    <td>75000 ₽</td>
+                    <td>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Просмотр</a>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Редактировать</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>CRM система</td>
+                    <td>DEF Inc</td>
+                    <td><span style="color: #ff1744;">Приостановлен</span></td>
+                    <td>120000 ₽</td>
+                    <td>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Просмотр</a>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Редактировать</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Создать новый проект</h2>
+        <form>
+            <input type="text" placeholder="Название проекта" required>
+            <select>
+                <option value="">Выберите клиента</option>
+                <option value="abc">ABC Corporation</option>
+                <option value="xyz">XYZ Ltd</option>
+                <option value="def">DEF Inc</option>
+            </select>
+            <input type="number" placeholder="Бюджет (₽)" required>
+            <textarea placeholder="Описание проекта"></textarea>
+            <button type="submit" class="btn">Создать проект</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Система управления проектами. Все права защищены.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>
