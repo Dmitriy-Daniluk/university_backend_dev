@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лиды - Система управления проектами</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/themes/dark-neon.css" id="theme-css">
+</head>
+<body data-theme="dark">
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">Система управления проектами</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="users.html" class="nav-link">Пользователи</a></li>
+                <li><a href="clients.html" class="nav-link">Клиенты</a></li>
+                <li><a href="projects.html" class="nav-link">Проекты</a></li>
+                <li><a href="tasks.html" class="nav-link">Задачи</a></li>
+                <li><a href="calendar.html" class="nav-link">Календарь</a></li>
+                <li><a href="leads.html" class="nav-link active">Лиды</a></li>
+                <li><a href="transactions.html" class="nav-link">Транзакции</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Управление лидами</h1>
+        
+        <div class="actions">
+            <a href="#" class="btn">Добавить нового лида</a>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Имя</th>
+                    <th>Компания</th>
+                    <th>Email</th>
+                    <th>Телефон</th>
+                    <th>Статус</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Александр Иванов</td>
+                    <td>ABC Corporation</td>
+                    <td>alex@abc.com</td>
+                    <td>+7 (495) 123-45-67</td>
+                    <td><span style="color: #00c853;">Контакт установлен</span></td>
+                    <td>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Просмотр</a>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Редактировать</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Елена Петрова</td>
+                    <td>XYZ Ltd</td>
+                    <td>elena@xyz.com</td>
+                    <td>+7 (495) 234-56-78</td>
+                    <td><span style="color: #ffab00;">В обработке</span></td>
+                    <td>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Просмотр</a>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Редактировать</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Дмитрий Сидоров</td>
+                    <td>DEF Inc</td>
+                    <td>dmitry@def.com</td>
+                    <td>+7 (495) 345-67-89</td>
+                    <td><span style="color: #ff1744;">Закрыт</span></td>
+                    <td>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Просмотр</a>
+                        <a href="#" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Редактировать</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Добавить нового лида</h2>
+        <form>
+            <input type="text" placeholder="Имя" required>
+            <input type="text" placeholder="Компания">
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Телефон">
+            <textarea placeholder="Комментарий"></textarea>
+            <button type="submit" class="btn">Добавить лид</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Система управления проектами. Все права защищены.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>
