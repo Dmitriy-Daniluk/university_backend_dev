@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Камп-менеджмент</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/themes/dark-neon.css" id="theme-css">
+</head>
+<body data-theme="dark">
+    <nav class="navbar">
+        <div class="nav-brand">Камп-менеджмент</div>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link active">Главная</a></li>
+            <li><a href="tasks.html" class="nav-link">Задачи</a></li>
+            <li><a href="projects.html" class="nav-link">Проекты</a></li>
+            <li><a href="clients.html" class="nav-link">Клиенты</a></li>
+            <li><a href="calendar.html" class="nav-link">Календарь</a></li>
+            <li><a href="leads.html" class="nav-link">Лиды</a></li>
+            <li><a href="transactions.html" class="nav-link">Транзакции</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero-section fade-in">
+            <div class="hero-content">
+                <h1 class="hero-title">Управляйте своими проектами с легкостью</h1>
+                <p class="hero-subtitle">Современная система управления проектами с интуитивным интерфейсом и мощными функциями</p>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">Начать работать</a>
+                    <a href="tasks.html" class="btn btn-secondary">Посмотреть задачи</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="stat-card">
+                        <h3>54</h3>
+                        <p>Активных проектов</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>128</h3>
+                        <p>Завершенных задач</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>23</h3>
+                        <p>Активных клиентов</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Overview -->
+        <section class="dashboard-overview fade-in">
+            <h2 class="section-title">Обзор системы</h2>
+            <div class="overview-cards">
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Проекты</h3>
+                    <p>Управляйте всеми вашими проектами в одном месте</p>
+                    <div class="card-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%"></div>
+                        </div>
+                        <span class="progress-text">75% завершено</span>
+                    </div>
+                </div>
+                
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 12C14.2091 12 16 10.2091 16 8C16 5.79086 14.2091 4 12 4C9.79086 4 8 5.79086 8 8C8 10.2091 9.79086 12 12 12Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 21C20 16.5817 16.4183 13 12 13C7.58172 13 4 16.5817 4 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Пользователи</h3>
+                    <p>Управляйте доступом и правами пользователей</p>
+                    <div class="card-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-text">40% активных</span>
+                    </div>
+                </div>
+                
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 8V12M12 16H12.01M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Клиенты</h3>
+                    <p>Отслеживайте взаимодействие с клиентами</p>
+                    <div class="card-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%"></div>
+                        </div>
+                        <span class="progress-text">60% активных</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Activity -->
+        <section class="recent-activity fade-in">
+            <h2 class="section-title">Последняя активность</h2>
+            <div class="activity-feed">
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Проект "Веб-сайт компании" обновлен</h4>
+                        <p>Иван Петров добавил новую задачу "Дизайн главной страницы"</p>
+                        <span class="activity-time">2 часа назад</span>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 12C14.2091 12 16 10.2091 16 8C16 5.79086 14.2091 4 12 4C9.79086 4 8 5.79086 8 8C8 10.2091 9.79086 12 12 12Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 21C20 16.5817 16.4183 13 12 13C7.58172 13 4 16.5817 4 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Новый клиент зарегистрирован</h4>
+                        <p>Компания "Технологии РУС" добавлена в систему</p>
+                        <span class="activity-time">5 часов назад</span>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 8V12M12 16H12.01M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="activity-content">
+                        <h4>Задача завершена</h4>
+                        <p>Анна Сидорова завершила задачу "Разработка API"</p>
+                        <span class="activity-time">1 день назад</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Камп-менеджмент</div>
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Главная</a>
+                <a href="projects.html" class="footer-link">Проекты</a>
+                <a href="tasks.html" class="footer-link">Задачи</a>
+                <a href="users.html" class="footer-link">Пользователи</a>
+                <a href="clients.html" class="footer-link">Клиенты</a>
+            </div>
+            <div class="footer-info">
+                <p>&copy; 2026 Система управления проектами. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>
