@@ -1,7 +1,0 @@
-# Git ignore file
-node_modules/
-.env
-dist/
-*.log
-.DS_Store
-docker-compose2.yml
